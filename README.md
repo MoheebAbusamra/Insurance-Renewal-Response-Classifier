@@ -67,7 +67,7 @@ Insurance-Renewal-Response-Classifier/
 | Section | Content | Status |
 |---|---|---|
 | 1 | Dataset description and exploration (training set only) | ✅ |
-| 2 | Preprocessing and clustering | ⏳ |
+| 2 | Preprocessing and clustering | ✅ |
 | 3 | Handling class imbalance | ⏳ |
 | 4 | Individual models and ensembles | ⏳ |
 | 5 | Hyperparameter optimisation and learning curves | ⏳ |
