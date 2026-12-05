@@ -20,7 +20,7 @@ IBM did not publish an official data dictionary for this dataset. The meanings b
 - **Meaning:** did the customer respond to the renewal offer?
 - **Values:** `Yes` or `No`. In the notebook: 1 = Yes, 0 = No.
 - **Example:** `No`
-- **In the data:** 1,308 Yes (14.3%). 163 of these are exact copies of other rows and are removed in Section 1.4, which leaves 1,145 Yes out of 8,971 (12.8%).
+- **In the data:** 1,308 Yes (14.3%), but these are only 218 different customers: 163 rows are exact copies and 927 are near-copies (same customer, different `State` / `Policy` / `Policy Type`). Section 1.4 keeps one row per customer, which leaves **218 Yes out of 8,044 (2.71%)**.
 
 ## Identifier (removed)
 
@@ -47,7 +47,7 @@ IBM did not publish an official data dictionary for this dataset. The meanings b
 - **Meaning:** the customer's work situation.
 - **Values:** Employed, Unemployed, Medical Leave, Disabled, Retired.
 - **Example:** `Employed`
-- **In the data:** retired customers respond far more often (72% in the full file).
+- **In the data:** retired customers respond far more often: 30% of them, against 2.7% overall (after removing copies, Section 1.4).
 
 ### `Gender`
 - **Meaning:** the customer's gender.
@@ -155,7 +155,7 @@ IBM did not publish an official data dictionary for this dataset. The meanings b
 - **Meaning:** which of the four renewal offers the customer received.
 - **Values:** Offer1, Offer2, Offer3, Offer4.
 - **Example:** `Offer1`
-- **In the data:** the strongest signal. In the full file, 23% of customers who received Offer2 responded, but none of the 1,024 who received Offer4 did.
+- **In the data:** the strongest signal. After removing copies (Section 1.4), 4.8% of customers who received Offer2 responded, but none of the 1,024 who received Offer4 did.
 
 ### `Sales Channel`
 - **Meaning:** how the offer reached the customer.
